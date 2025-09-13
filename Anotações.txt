@@ -1,8 +1,17 @@
-git commit -m "Texto autoexplicativo para commit"
+git init (inicia um novo repositorio na pasta atual)
 
-Git status (local e situação do commit)
+git commit -m "Texto autoexplicativo para commit" (Grava auterações feitas como nova versão de codigo)
+
+Git status (Historico de commits)
 
 git add (adiciona arquivo )_
 
-git add . (Adiciona todos os arquivos
-)
+git add . (Adiciona todos os arquivos)
+
+node {Nome do arquivo} (Executa a aplicação)
+
+git checkout {id do commit} (Restabelece commit atual ou anterior)
+
+branch (Codigo fora da produção)
+
+git branch (Listagem de ramificações)
