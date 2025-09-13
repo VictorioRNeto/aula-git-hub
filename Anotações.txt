@@ -1,0 +1,8 @@
+git commit -m "Texto autoexplicativo para commit"
+
+Git status (local e situação do commit)
+
+git add (adiciona arquivo )_
+
+git add . (Adiciona todos os arquivos
+)
