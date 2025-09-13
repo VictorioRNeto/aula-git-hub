@@ -15,3 +15,4 @@ git checkout {id do commit} (Restabelece commit atual ou anterior)
 branch (Codigo fora da produção)
 
 git branch (Listagem de ramificações)
+
